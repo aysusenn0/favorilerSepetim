@@ -48,7 +48,7 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="GPR-tm-Khj">
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="selectImage" translatesAutoresizingMaskIntoConstraints="NO" id="GPR-tm-Khj">
                                 <rect key="frame" x="61" y="129" width="271" height="152"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
@@ -95,6 +95,7 @@
                         <outlet property="fiyatTextField" destination="gte-76-ieZ" id="iNs-DR-TKk"/>
                         <outlet property="imageView" destination="GPR-tm-Khj" id="Owf-kL-Hlw"/>
                         <outlet property="isimTextField" destination="fBz-Q9-EYz" id="vhi-M1-ytH"/>
+                        <outlet property="kaydetButton" destination="LdQ-Su-VFp" id="VQ5-oc-zEQ"/>
                         <outlet property="markaTextField" destination="3xm-0X-UZm" id="AZT-6z-818"/>
                     </connections>
                 </viewController>
@@ -122,6 +123,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="selectImage" width="980" height="980"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
